@@ -1,0 +1,21 @@
+{
+  "checks": 15,
+  "status": "pass",
+  "names": [
+    "raw history remains raw; final decision reserve uses marks",
+    "one pending order per mint",
+    "failed sell charges once and retains exit",
+    "sell backoff blocks immediate retry",
+    "sell retry gets a fresh id",
+    "rejected bank is not banked",
+    "partial bank is unqualified and resets phase peak",
+    "completed actual qualifying spend counts once",
+    "completion reconciliation is idempotent",
+    "subfloor partial buy cannot qualify",
+    "slot pacing never switches to later block times",
+    "block-time pacing reaches target using elapsed input",
+    "liquidity split is largest integer under 95% real reserve",
+    "coverage loss budget pauses new coverage",
+    "equity guard permanently halts buys and orders flatten"
+  ]
+}

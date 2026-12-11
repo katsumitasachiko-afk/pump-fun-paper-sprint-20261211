@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "checks": 8,
+  "names": [
+    "pullback cannot buy the sell that creates its low",
+    "recovery can qualify with negative net since arm",
+    "creator veto overrides a recovered pullback",
+    "large-sell veto overrides a recovered pullback",
+    "direct coverage still requires distributed positive demand",
+    "direct coverage rejects concentrated buyer count",
+    "direct coverage rejects net outflow",
+    "direct coverage rejects demand below its reserve-relative floor"
+  ]
+}

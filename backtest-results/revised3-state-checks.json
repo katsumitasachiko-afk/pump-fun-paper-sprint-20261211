@@ -1,0 +1,22 @@
+{
+  "status": "pass",
+  "checks": 16,
+  "names": [
+    "H main parameters equal G",
+    "H coverage and pacing parameters equal F",
+    "I coverage and pacing parameters equal F",
+    "I holding and sizing parameters equal G",
+    "two positive post-trough windows and held reclaim can qualify",
+    "a rally without the measured dip cannot qualify",
+    "a single bounce before both windows exist cannot qualify",
+    "a reclaim must persist for four slots",
+    "an intrabatch dip resets a reclaim even if the final price recovers",
+    "a new low restarts both recovery windows",
+    "later buying cannot offset a negative first recovery window",
+    "creator veto overrides sustained recovery",
+    "large-sell veto overrides sustained recovery",
+    "an intrabatch price-bound violation cannot be erased by recovery",
+    "old buyers alone cannot confirm the new entry",
+    "newcomers before the latest trough do not count"
+  ]
+}
